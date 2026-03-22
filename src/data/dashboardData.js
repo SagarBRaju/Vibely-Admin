@@ -1,0 +1,120 @@
+import {
+  Users,
+  Activity,
+  DollarSign,
+  FileText,
+  Shield,
+  CreditCard,
+  Ticket,
+  Image,
+} from "lucide-react";
+
+export const DASHBOARD_DATA = {
+  header: {
+    title: "Admin Dashboard",
+    subtitle: "Overview of system activity",
+    actionText: "Add New User",
+  },
+  metrics: [
+    {
+      label: "Total Users",
+      value: "2,450",
+      trend: "+12.5%",
+      icon: Users,
+      theme: "blue",
+    },
+    {
+      label: "Active Sessions",
+      value: "1,870",
+      trend: "+8.2%",
+      icon: Activity,
+      theme: "indigo",
+    },
+    {
+      label: "Total Revenue",
+      value: "$54,200",
+      trend: "+16.4%",
+      icon: DollarSign,
+      theme: "emerald",
+    },
+    {
+      label: "System Reports",
+      value: "124",
+      trend: "+2.1%",
+      icon: FileText,
+      theme: "violet",
+    },
+  ],
+  analytics: [
+    { month: "Jan", value: 400 },
+    { month: "Feb", value: 700 },
+    { month: "Mar", value: 900 },
+    { month: "Apr", value: 1300 },
+    { month: "May", value: 1700 },
+    { month: "Jun", value: 2100 },
+  ],
+  feed: [
+    {
+      user: "System Admin",
+      timestamp: "2m",
+      event: "Updated global security settings",
+      status: "blue",
+    },
+    {
+      user: "Editor",
+      timestamp: "14m",
+      event: "Uploaded 5 new banner assets",
+      status: "indigo",
+    },
+    {
+      user: "System",
+      timestamp: "1h",
+      event: "Daily backup completed successfully",
+      status: "emerald",
+    },
+  ],
+  navigation: [
+    {
+      title: "Users",
+      icon: Users,
+      path: "/users",
+      color: "text-blue-500",
+      bg: "bg-blue-50/50",
+    },
+    {
+      title: "Roles",
+      icon: Shield,
+      path: "/app-management/roles",
+      color: "text-purple-500",
+      bg: "bg-purple-50/50",
+    },
+    {
+      title: "Plans",
+      icon: CreditCard,
+      path: "/app-management/subscriptions",
+      color: "text-orange-500",
+      bg: "bg-orange-50/50",
+    },
+    {
+      title: "Coupons",
+      icon: Ticket,
+      path: "/app-management/coupons",
+      color: "text-pink-500",
+      bg: "bg-pink-50/50",
+    },
+    {
+      title: "Banners",
+      icon: Image,
+      path: "/app-management/banners",
+      color: "text-emerald-500",
+      bg: "bg-emerald-50/50",
+    },
+    {
+      title: "Reports",
+      icon: FileText,
+      path: "/reports",
+      color: "text-indigo-500",
+      bg: "bg-indigo-50/50",
+    },
+  ],
+};
